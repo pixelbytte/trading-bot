@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T09:41:14.672453",
+  "generated_at": "2026-12-01T22:10:09.014426",
   "today": "2026-12-01",
   "summary": {
-    "trades_today": 0,
+    "trades_today": 2,
     "realized_pnl": 0.0,
     "dt_pnl": 0.0,
     "lt_pnl": 0.0,
@@ -13,6 +13,28 @@
   "open_positions": [],
   "strategy_stats": [],
   "recent_trades": [
+    {
+      "ts": "2026-12-01 22:10:08.351820",
+      "ticker": "EICHERMOT",
+      "side": "buy",
+      "qty": 46.0,
+      "price": 8070.0,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": null,
+      "portfolio_type": "india_paper"
+    },
+    {
+      "ts": "2026-12-01 22:10:07.651449",
+      "ticker": "TECHM",
+      "side": "buy",
+      "qty": 405.0,
+      "price": 924.45,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": null,
+      "portfolio_type": "india_paper"
+    },
     {
       "ts": "2026-10-26 09:35:55.847588",
       "ticker": "AXISBANK",
@@ -540,31 +562,27 @@
       "status": "paper_fill",
       "pnl": 3410.404248046883,
       "portfolio_type": "india_paper"
-    },
-    {
-      "ts": "2026-08-21 09:34:29.380940",
-      "ticker": "ICICIBANK",
-      "side": "buy",
-      "qty": 132.0,
-      "price": 1419.0,
-      "strategy": "bracket",
-      "status": "paper_fill",
-      "pnl": -990.0,
-      "portfolio_type": "india_paper"
-    },
-    {
-      "ts": "2026-08-21 08:56:59.176759",
-      "ticker": "ICICIBANK",
-      "side": "buy",
-      "qty": 132.0,
-      "price": 1418.5,
-      "strategy": "bracket",
-      "status": "paper_fill",
-      "pnl": -924.0,
-      "portfolio_type": "india_paper"
     }
   ],
   "recent_signals": [
+    {
+      "ts": "2026-12-01 22:10:08.349867",
+      "ticker": "EICHERMOT",
+      "strategy": "momentum",
+      "action": "buy",
+      "confidence": 0.72,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-12-01 22:10:07.631727",
+      "ticker": "TECHM",
+      "strategy": "ma_rsi",
+      "action": "buy",
+      "confidence": 0.7,
+      "acted": true,
+      "skip_reason": ""
+    },
     {
       "ts": "2026-10-26 09:35:55.844888",
       "ticker": "AXISBANK",
@@ -816,24 +834,6 @@
       "confidence": 0.638,
       "acted": true,
       "skip_reason": ""
-    },
-    {
-      "ts": "2026-09-10 08:35:31.737920",
-      "ticker": "HDFCBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.659,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-09-09 08:33:47.899379",
-      "ticker": "AXISBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.9,
-      "acted": true,
-      "skip_reason": ""
     }
   ],
   "daily_history": [
@@ -842,7 +842,7 @@
       "pnl": 0.0,
       "dt_pnl": 0.0,
       "lt_pnl": 0.0,
-      "num_trades": 0,
+      "num_trades": 2,
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0
@@ -1440,17 +1440,50 @@
   ],
   "india": {
     "summary": {
-      "trades_today": 0,
+      "trades_today": 2,
       "pnl_today": 0.0,
       "total_pnl": -80694.74682617198,
-      "total_trades": 148,
+      "total_trades": 150,
       "wins": 22,
       "losses": 126,
       "win_rate": 0.14864864864864866
     },
-    "open_positions": [],
+    "open_positions": [
+      {
+        "ticker": "TECHM",
+        "qty": 405,
+        "avg_entry": 924.45
+      },
+      {
+        "ticker": "EICHERMOT",
+        "qty": 46,
+        "avg_entry": 8070.0
+      }
+    ],
     "strategy_stats": [],
     "recent_trades": [
+      {
+        "ts": "2026-12-01 22:10:08.351820",
+        "ticker": "EICHERMOT",
+        "side": "buy",
+        "qty": 46.0,
+        "price": 8070.0,
+        "strategy": "bracket",
+        "status": "paper_fill",
+        "pnl": null,
+        "notes": "SL=7768.34 TGT=8673.32"
+      },
+      {
+        "ts": "2026-12-01 22:10:07.651449",
+        "ticker": "TECHM",
+        "side": "buy",
+        "qty": 405.0,
+        "price": 924.45,
+        "strategy": "bracket",
+        "status": "paper_fill",
+        "pnl": null,
+        "notes": "SL=884.13 TGT=1005.10"
+      },
       {
         "ts": "2026-10-26 09:35:55.847588",
         "ticker": "AXISBANK",
@@ -3085,7 +3118,7 @@
     {
       "date": "2026-12-01",
       "pnl": 0.0,
-      "num_trades": 0,
+      "num_trades": 2,
       "wins": 22,
       "losses": 126,
       "win_rate": 0.14864864864864866
