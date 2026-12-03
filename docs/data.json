@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:37:14.613650",
+  "generated_at": "2026-12-03T16:23:58.789336",
   "today": "2026-12-03",
   "summary": {
     "trades_today": 0,
@@ -566,6 +566,33 @@
   ],
   "recent_signals": [
     {
+      "ts": "2026-12-03 16:23:58.494806",
+      "ticker": "LLY",
+      "strategy": "momentum",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-03 16:23:58.475330",
+      "ticker": "MA",
+      "strategy": "momentum",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-03 16:23:58.444663",
+      "ticker": "V",
+      "strategy": "momentum",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
       "ts": "2026-12-01 22:10:08.349867",
       "ticker": "EICHERMOT",
       "strategy": "momentum",
@@ -805,33 +832,6 @@
       "strategy": "india_orb",
       "action": "buy",
       "confidence": 0.768,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-09-11 08:30:06.752440",
-      "ticker": "ICICIBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.823,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-09-11 08:30:06.272833",
-      "ticker": "HDFCBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.9,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-09-10 08:35:32.691049",
-      "ticker": "TVSMOTOR",
-      "strategy": "nse_oversold_bounce",
-      "action": "buy",
-      "confidence": 0.638,
       "acted": true,
       "skip_reason": ""
     }
