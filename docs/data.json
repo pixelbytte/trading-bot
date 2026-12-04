@@ -1,17 +1,27 @@
 {
-  "generated_at": "2026-12-04T10:29:48.671048",
+  "generated_at": "2026-12-04T13:59:16.332743",
   "today": "2026-12-04",
   "summary": {
     "trades_today": 4,
-    "realized_pnl": 0.0,
+    "realized_pnl": -8282.80317382812,
     "dt_pnl": 0.0,
     "lt_pnl": 0.0,
     "wins": 0,
-    "losses": 0,
+    "losses": 2,
     "win_rate": 0.0
   },
   "open_positions": [],
-  "strategy_stats": [],
+  "strategy_stats": [
+    {
+      "strategy": "bracket",
+      "trades": 2,
+      "wins": 0,
+      "losses": 2,
+      "total_pnl": -8282.8,
+      "win_rate": 0.0,
+      "avg_r": -82.828
+    }
+  ],
   "recent_trades": [
     {
       "ts": "2026-12-04 04:56:30.229582",
@@ -32,7 +42,7 @@
       "price": 526.25,
       "strategy": "bracket",
       "status": "paper_fill",
-      "pnl": null,
+      "pnl": -3043.799999999984,
       "portfolio_type": "india_paper"
     },
     {
@@ -43,7 +53,7 @@
       "price": 1440.4000244140625,
       "strategy": "bracket",
       "status": "paper_fill",
-      "pnl": null,
+      "pnl": -5239.003173828137,
       "portfolio_type": "india_paper"
     },
     {
@@ -566,33 +576,6 @@
   ],
   "recent_signals": [
     {
-      "ts": "2026-12-04 08:59:18.279859",
-      "ticker": "LLY",
-      "strategy": "momentum",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-04 08:59:18.166023",
-      "ticker": "MA",
-      "strategy": "momentum",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-04 08:59:18.117503",
-      "ticker": "V",
-      "strategy": "momentum",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
       "ts": "2026-12-04 04:56:30.226698",
       "ticker": "AUROPHARMA",
       "strategy": "momentum",
@@ -834,17 +817,44 @@
       "confidence": 0.9,
       "acted": true,
       "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-16 09:00:50.301521",
+      "ticker": "SBIN",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-16 09:00:48.533642",
+      "ticker": "HDFCBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.679,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-11 08:30:07.851576",
+      "ticker": "KOTAKBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
     }
   ],
   "daily_history": [
     {
       "date": "2026-12-04",
-      "pnl": 0.0,
+      "pnl": -8282.80317382812,
       "dt_pnl": 0.0,
       "lt_pnl": 0.0,
       "num_trades": 4,
       "wins": 0,
-      "losses": 0,
+      "losses": 2,
       "win_rate": 0.0
     },
     {
@@ -1441,12 +1451,12 @@
   "india": {
     "summary": {
       "trades_today": 4,
-      "pnl_today": 0.0,
-      "total_pnl": -80694.74682617198,
+      "pnl_today": -8282.80317382812,
+      "total_pnl": -88977.55000000009,
       "total_trades": 154,
       "wins": 22,
-      "losses": 126,
-      "win_rate": 0.14864864864864866
+      "losses": 128,
+      "win_rate": 0.14666666666666667
     },
     "open_positions": [
       {
@@ -1465,22 +1475,21 @@
         "avg_entry": 1650.7
       },
       {
-        "ticker": "AXISBANK",
-        "qty": 130,
-        "avg_entry": 1440.4
-      },
-      {
-        "ticker": "KOTAKBANK",
-        "qty": 356,
-        "avg_entry": 526.25
-      },
-      {
         "ticker": "AUROPHARMA",
         "qty": 199,
         "avg_entry": 1878.4
       }
     ],
-    "strategy_stats": [],
+    "strategy_stats": [
+      {
+        "strategy": "bracket",
+        "trades": 2,
+        "wins": 0,
+        "losses": 2,
+        "total_pnl": -8282.8,
+        "win_rate": 0.0
+      }
+    ],
     "recent_trades": [
       {
         "ts": "2026-12-04 04:56:30.229582",
@@ -1501,8 +1510,8 @@
         "price": 526.25,
         "strategy": "bracket",
         "status": "paper_fill",
-        "pnl": null,
-        "notes": "SL=517.70 TGT=543.35"
+        "pnl": -3043.799999999984,
+        "notes": "SL=517.70 TGT=543.35 | STOP @517.7"
       },
       {
         "ts": "2026-12-04 04:56:28.776062",
@@ -1512,8 +1521,8 @@
         "price": 1440.4000244140625,
         "strategy": "bracket",
         "status": "paper_fill",
-        "pnl": null,
-        "notes": "SL=1400.10 TGT=1521.00"
+        "pnl": -5239.003173828137,
+        "notes": "SL=1400.10 TGT=1521.00 | STOP @1400.1"
       },
       {
         "ts": "2026-12-04 04:56:27.772774",
@@ -3181,11 +3190,11 @@
   "india_daily_history": [
     {
       "date": "2026-12-04",
-      "pnl": 0.0,
+      "pnl": -8282.80317382812,
       "num_trades": 4,
       "wins": 22,
-      "losses": 126,
-      "win_rate": 0.14864864864864866
+      "losses": 128,
+      "win_rate": 0.14666666666666667
     },
     {
       "date": "2026-12-03",
