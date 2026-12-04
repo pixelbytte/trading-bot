@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T20:49:58.892473",
-  "today": "2026-12-03",
+  "generated_at": "2026-12-04T04:56:30.748469",
+  "today": "2026-12-04",
   "summary": {
-    "trades_today": 0,
+    "trades_today": 4,
     "realized_pnl": 0.0,
     "dt_pnl": 0.0,
     "lt_pnl": 0.0,
@@ -13,6 +13,50 @@
   "open_positions": [],
   "strategy_stats": [],
   "recent_trades": [
+    {
+      "ts": "2026-12-04 04:56:30.229582",
+      "ticker": "AUROPHARMA",
+      "side": "buy",
+      "qty": 199.0,
+      "price": 1878.4,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": null,
+      "portfolio_type": "india_paper"
+    },
+    {
+      "ts": "2026-12-04 04:56:29.268221",
+      "ticker": "KOTAKBANK",
+      "side": "buy",
+      "qty": 356.0,
+      "price": 526.25,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": null,
+      "portfolio_type": "india_paper"
+    },
+    {
+      "ts": "2026-12-04 04:56:28.776062",
+      "ticker": "AXISBANK",
+      "side": "buy",
+      "qty": 130.0,
+      "price": 1440.4000244140625,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": null,
+      "portfolio_type": "india_paper"
+    },
+    {
+      "ts": "2026-12-04 04:56:27.772774",
+      "ticker": "ICICIBANK",
+      "side": "buy",
+      "qty": 113.0,
+      "price": 1650.699951171875,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": null,
+      "portfolio_type": "india_paper"
+    },
     {
       "ts": "2026-12-01 22:10:08.351820",
       "ticker": "EICHERMOT",
@@ -518,79 +562,44 @@
       "status": "paper_fill",
       "pnl": -1467.193603515625,
       "portfolio_type": "india_paper"
-    },
-    {
-      "ts": "2026-08-25 08:21:56.804008",
-      "ticker": "ICICIBANK",
-      "side": "buy",
-      "qty": 131.0,
-      "price": 1422.4000244140625,
-      "strategy": "bracket",
-      "status": "paper_fill",
-      "pnl": -1689.9031982421875,
-      "portfolio_type": "india_paper"
-    },
-    {
-      "ts": "2026-08-25 07:31:00.088181",
-      "ticker": "ICICIBANK",
-      "side": "buy",
-      "qty": 131.0,
-      "price": 1423.0,
-      "strategy": "bracket",
-      "status": "paper_fill",
-      "pnl": -1768.5,
-      "portfolio_type": "india_paper"
-    },
-    {
-      "ts": "2026-08-25 06:43:42.200310",
-      "ticker": "ICICIBANK",
-      "side": "buy",
-      "qty": 131.0,
-      "price": 1422.5999755859375,
-      "strategy": "bracket",
-      "status": "paper_fill",
-      "pnl": -1716.0968017578125,
-      "portfolio_type": "india_paper"
-    },
-    {
-      "ts": "2026-08-25 05:57:16.950846",
-      "ticker": "BAJFINANCE",
-      "side": "buy",
-      "qty": 174.0,
-      "price": 1077.0999755859375,
-      "strategy": "bracket",
-      "status": "paper_fill",
-      "pnl": 3410.404248046883,
-      "portfolio_type": "india_paper"
     }
   ],
   "recent_signals": [
     {
-      "ts": "2026-12-03 16:23:58.494806",
-      "ticker": "LLY",
+      "ts": "2026-12-04 04:56:30.226698",
+      "ticker": "AUROPHARMA",
       "strategy": "momentum",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
+      "action": "buy",
+      "confidence": 0.72,
+      "acted": true,
+      "skip_reason": ""
     },
     {
-      "ts": "2026-12-03 16:23:58.475330",
-      "ticker": "MA",
-      "strategy": "momentum",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
+      "ts": "2026-12-04 04:56:29.265480",
+      "ticker": "KOTAKBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
     },
     {
-      "ts": "2026-12-03 16:23:58.444663",
-      "ticker": "V",
-      "strategy": "momentum",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
+      "ts": "2026-12-04 04:56:28.773088",
+      "ticker": "AXISBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-12-04 04:56:27.769157",
+      "ticker": "ICICIBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.723,
+      "acted": true,
+      "skip_reason": ""
     },
     {
       "ts": "2026-12-01 22:10:08.349867",
@@ -825,18 +834,19 @@
       "confidence": 0.9,
       "acted": true,
       "skip_reason": ""
-    },
-    {
-      "ts": "2026-09-11 08:30:07.201394",
-      "ticker": "AXISBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.768,
-      "acted": true,
-      "skip_reason": ""
     }
   ],
   "daily_history": [
+    {
+      "date": "2026-12-04",
+      "pnl": 0.0,
+      "dt_pnl": 0.0,
+      "lt_pnl": 0.0,
+      "num_trades": 4,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0
+    },
     {
       "date": "2026-12-03",
       "pnl": 0.0,
@@ -1426,24 +1436,14 @@
       "wins": 0,
       "losses": 2,
       "win_rate": 0.0
-    },
-    {
-      "date": "2026-09-22",
-      "pnl": 0.0,
-      "dt_pnl": 0.0,
-      "lt_pnl": 0.0,
-      "num_trades": 0,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": 0.0
     }
   ],
   "india": {
     "summary": {
-      "trades_today": 0,
+      "trades_today": 4,
       "pnl_today": 0.0,
       "total_pnl": -80694.74682617198,
-      "total_trades": 150,
+      "total_trades": 154,
       "wins": 22,
       "losses": 126,
       "win_rate": 0.14864864864864866
@@ -1458,10 +1458,74 @@
         "ticker": "EICHERMOT",
         "qty": 46,
         "avg_entry": 8070.0
+      },
+      {
+        "ticker": "ICICIBANK",
+        "qty": 113,
+        "avg_entry": 1650.7
+      },
+      {
+        "ticker": "AXISBANK",
+        "qty": 130,
+        "avg_entry": 1440.4
+      },
+      {
+        "ticker": "KOTAKBANK",
+        "qty": 356,
+        "avg_entry": 526.25
+      },
+      {
+        "ticker": "AUROPHARMA",
+        "qty": 199,
+        "avg_entry": 1878.4
       }
     ],
     "strategy_stats": [],
     "recent_trades": [
+      {
+        "ts": "2026-12-04 04:56:30.229582",
+        "ticker": "AUROPHARMA",
+        "side": "buy",
+        "qty": 199.0,
+        "price": 1878.4,
+        "strategy": "bracket",
+        "status": "paper_fill",
+        "pnl": null,
+        "notes": "SL=1813.27 TGT=2008.67"
+      },
+      {
+        "ts": "2026-12-04 04:56:29.268221",
+        "ticker": "KOTAKBANK",
+        "side": "buy",
+        "qty": 356.0,
+        "price": 526.25,
+        "strategy": "bracket",
+        "status": "paper_fill",
+        "pnl": null,
+        "notes": "SL=517.70 TGT=543.35"
+      },
+      {
+        "ts": "2026-12-04 04:56:28.776062",
+        "ticker": "AXISBANK",
+        "side": "buy",
+        "qty": 130.0,
+        "price": 1440.4000244140625,
+        "strategy": "bracket",
+        "status": "paper_fill",
+        "pnl": null,
+        "notes": "SL=1400.10 TGT=1521.00"
+      },
+      {
+        "ts": "2026-12-04 04:56:27.772774",
+        "ticker": "ICICIBANK",
+        "side": "buy",
+        "qty": 113.0,
+        "price": 1650.699951171875,
+        "strategy": "bracket",
+        "status": "paper_fill",
+        "pnl": null,
+        "notes": "SL=1630.80 TGT=1690.50"
+      },
       {
         "ts": "2026-12-01 22:10:08.351820",
         "ticker": "EICHERMOT",
@@ -3116,6 +3180,14 @@
   },
   "india_daily_history": [
     {
+      "date": "2026-12-04",
+      "pnl": 0.0,
+      "num_trades": 4,
+      "wins": 22,
+      "losses": 126,
+      "win_rate": 0.14864864864864866
+    },
+    {
       "date": "2026-12-03",
       "pnl": 0.0,
       "num_trades": 0,
@@ -3586,14 +3658,6 @@
       "wins": 21,
       "losses": 112,
       "win_rate": 0.15789473684210525
-    },
-    {
-      "date": "2026-09-22",
-      "pnl": 0.0,
-      "num_trades": 0,
-      "wins": 21,
-      "losses": 110,
-      "win_rate": 0.16030534351145037
     }
   ]
 }
