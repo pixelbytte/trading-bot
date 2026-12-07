@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T02:44:50.026409",
-  "today": "2026-12-05",
+  "generated_at": "2026-12-07T14:35:12.338394",
+  "today": "2026-12-07",
   "summary": {
     "trades_today": 0,
     "realized_pnl": 0.0,
@@ -576,15 +576,6 @@
   ],
   "recent_signals": [
     {
-      "ts": "2026-12-04 21:53:59.460025",
-      "ticker": "MSFT",
-      "strategy": "mean_reversion",
-      "action": "buy",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "Daily loss limit hit: $-8282.80"
-    },
-    {
       "ts": "2026-12-04 04:56:30.226698",
       "ticker": "AUROPHARMA",
       "strategy": "momentum",
@@ -844,9 +835,28 @@
       "confidence": 0.679,
       "acted": true,
       "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-11 08:30:07.851576",
+      "ticker": "KOTAKBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
     }
   ],
   "daily_history": [
+    {
+      "date": "2026-12-07",
+      "pnl": 0.0,
+      "dt_pnl": 0.0,
+      "lt_pnl": 0.0,
+      "num_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0
+    },
     {
       "date": "2026-12-05",
       "pnl": 0.0,
@@ -1435,16 +1445,6 @@
       "num_trades": 2,
       "wins": 0,
       "losses": 1,
-      "win_rate": 0.0
-    },
-    {
-      "date": "2026-09-24",
-      "pnl": 0.0,
-      "dt_pnl": 0.0,
-      "lt_pnl": 0.0,
-      "num_trades": 0,
-      "wins": 0,
-      "losses": 0,
       "win_rate": 0.0
     }
   ],
@@ -3189,6 +3189,14 @@
   },
   "india_daily_history": [
     {
+      "date": "2026-12-07",
+      "pnl": 0.0,
+      "num_trades": 0,
+      "wins": 22,
+      "losses": 128,
+      "win_rate": 0.14666666666666667
+    },
+    {
       "date": "2026-12-05",
       "pnl": 0.0,
       "num_trades": 0,
@@ -3659,14 +3667,6 @@
       "wins": 21,
       "losses": 113,
       "win_rate": 0.15671641791044777
-    },
-    {
-      "date": "2026-09-24",
-      "pnl": 0.0,
-      "num_trades": 0,
-      "wins": 21,
-      "losses": 112,
-      "win_rate": 0.15789473684210525
     }
   ]
 }
