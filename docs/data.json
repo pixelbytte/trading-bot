@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:54:46.974088",
+  "generated_at": "2026-12-10T04:58:25.832476",
   "today": "2026-12-10",
   "summary": {
     "trades_today": 0,
@@ -576,6 +576,15 @@
   ],
   "recent_signals": [
     {
+      "ts": "2026-12-10 04:58:25.489202",
+      "ticker": "V",
+      "strategy": "mean_reversion",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
       "ts": "2026-12-04 04:56:30.226698",
       "ticker": "AUROPHARMA",
       "strategy": "momentum",
@@ -833,15 +842,6 @@
       "strategy": "india_orb",
       "action": "buy",
       "confidence": 0.679,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-09-11 08:30:07.851576",
-      "ticker": "KOTAKBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.9,
       "acted": true,
       "skip_reason": ""
     }
