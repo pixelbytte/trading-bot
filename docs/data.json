@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T09:10:11.286332",
+  "generated_at": "2026-12-10T19:10:09.800694",
   "today": "2026-12-10",
   "summary": {
-    "trades_today": 0,
+    "trades_today": 1,
     "realized_pnl": 0.0,
     "dt_pnl": 0.0,
     "lt_pnl": 0.0,
@@ -23,6 +23,17 @@
     }
   ],
   "recent_trades": [
+    {
+      "ts": "2026-12-10 19:10:08.672368",
+      "ticker": "HAL",
+      "side": "buy",
+      "qty": 68.0,
+      "price": 5475.0,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": null,
+      "portfolio_type": "india_paper"
+    },
     {
       "ts": "2026-12-04 04:56:30.229582",
       "ticker": "AUROPHARMA",
@@ -561,28 +572,17 @@
       "status": "paper_fill",
       "pnl": 7266.3027893066455,
       "portfolio_type": "india_paper"
-    },
-    {
-      "ts": "2026-08-25 09:06:57.489617",
-      "ticker": "ICICIBANK",
-      "side": "buy",
-      "qty": 131.0,
-      "price": 1420.699951171875,
-      "strategy": "bracket",
-      "status": "paper_fill",
-      "pnl": -1467.193603515625,
-      "portfolio_type": "india_paper"
     }
   ],
   "recent_signals": [
     {
-      "ts": "2026-12-10 04:58:25.489202",
-      "ticker": "V",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
+      "ts": "2026-12-10 19:10:08.668096",
+      "ticker": "HAL",
+      "strategy": "momentum",
+      "action": "buy",
+      "confidence": 0.72,
+      "acted": true,
+      "skip_reason": ""
     },
     {
       "ts": "2026-12-04 04:56:30.226698",
@@ -852,7 +852,7 @@
       "pnl": 0.0,
       "dt_pnl": 0.0,
       "lt_pnl": 0.0,
-      "num_trades": 0,
+      "num_trades": 1,
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0
@@ -1450,10 +1450,10 @@
   ],
   "india": {
     "summary": {
-      "trades_today": 0,
+      "trades_today": 1,
       "pnl_today": 0.0,
       "total_pnl": -88977.55000000009,
-      "total_trades": 154,
+      "total_trades": 155,
       "wins": 22,
       "losses": 128,
       "win_rate": 0.14666666666666667
@@ -1478,6 +1478,11 @@
         "ticker": "AUROPHARMA",
         "qty": 199,
         "avg_entry": 1878.4
+      },
+      {
+        "ticker": "HAL",
+        "qty": 68,
+        "avg_entry": 5475.0
       }
     ],
     "strategy_stats": [
@@ -1491,6 +1496,17 @@
       }
     ],
     "recent_trades": [
+      {
+        "ts": "2026-12-10 19:10:08.672368",
+        "ticker": "HAL",
+        "side": "buy",
+        "qty": 68.0,
+        "price": 5475.0,
+        "strategy": "bracket",
+        "status": "paper_fill",
+        "pnl": null,
+        "notes": "SL=5266.31 TGT=5892.38"
+      },
       {
         "ts": "2026-12-04 04:56:30.229582",
         "ticker": "AUROPHARMA",
@@ -3191,7 +3207,7 @@
     {
       "date": "2026-12-10",
       "pnl": 0.0,
-      "num_trades": 0,
+      "num_trades": 1,
       "wins": 22,
       "losses": 128,
       "win_rate": 0.14666666666666667
