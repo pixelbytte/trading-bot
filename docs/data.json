@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T09:24:37.466203",
+  "generated_at": "2026-12-16T15:01:01.214974",
   "today": "2026-12-16",
   "summary": {
-    "trades_today": 1,
+    "trades_today": 0,
     "realized_pnl": 0.0,
     "dt_pnl": 0.0,
     "lt_pnl": 0.0,
@@ -23,17 +23,6 @@
     }
   ],
   "recent_trades": [
-    {
-      "ts": "2026-12-16 06:56:09.259142",
-      "ticker": "HD",
-      "side": "buy",
-      "qty": 11.0,
-      "price": 353.1,
-      "strategy": "mean_reversion",
-      "status": "OrderStatus.ACCEPTED",
-      "pnl": null,
-      "portfolio_type": "day_trading"
-    },
     {
       "ts": "2026-12-11 20:23:51.292564",
       "ticker": "BHARTIARTL",
@@ -572,18 +561,20 @@
       "status": "paper_fill",
       "pnl": -1751.197851562496,
       "portfolio_type": "india_paper"
+    },
+    {
+      "ts": "2026-09-01 09:06:07.653043",
+      "ticker": "HDFCBANK",
+      "side": "buy",
+      "qty": 132.0,
+      "price": 709.0,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": -924.0,
+      "portfolio_type": "india_paper"
     }
   ],
   "recent_signals": [
-    {
-      "ts": "2026-12-16 06:56:09.282933",
-      "ticker": "HD",
-      "strategy": "mean_reversion",
-      "action": "buy",
-      "confidence": 0.65,
-      "acted": true,
-      "skip_reason": ""
-    },
     {
       "ts": "2026-12-11 20:23:51.280085",
       "ticker": "BHARTIARTL",
@@ -844,6 +835,15 @@
       "confidence": 0.9,
       "acted": true,
       "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-16 09:00:50.301521",
+      "ticker": "SBIN",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
     }
   ],
   "daily_history": [
@@ -852,7 +852,7 @@
       "pnl": 0.0,
       "dt_pnl": 0.0,
       "lt_pnl": 0.0,
-      "num_trades": 1,
+      "num_trades": 0,
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0
