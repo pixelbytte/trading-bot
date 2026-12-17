@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:41:02.229244",
+  "generated_at": "2026-12-17T10:44:32.043961",
   "today": "2026-12-17",
   "summary": {
     "trades_today": 0,
@@ -13,36 +13,16 @@
   "open_positions": [],
   "strategy_stats": [
     {
-      "strategy": "mean_reversion",
-      "trades": 1,
-      "wins": 0,
-      "losses": 1,
-      "total_pnl": -649.29,
-      "win_rate": 0.0,
-      "avg_r": -12.986
-    },
-    {
       "strategy": "bracket",
-      "trades": 2,
+      "trades": 3,
       "wins": 0,
-      "losses": 2,
-      "total_pnl": -8282.8,
+      "losses": 3,
+      "total_pnl": -10531.5,
       "win_rate": 0.0,
-      "avg_r": -82.828
+      "avg_r": -70.21
     }
   ],
   "recent_trades": [
-    {
-      "ts": "2026-12-16 22:07:20.553144",
-      "ticker": "LLY",
-      "side": "buy",
-      "qty": 3.0,
-      "price": 1405.43,
-      "strategy": "mean_reversion",
-      "status": "OrderStatus.ACCEPTED",
-      "pnl": -649.2900000000002,
-      "portfolio_type": "day_trading"
-    },
     {
       "ts": "2026-12-11 20:23:51.292564",
       "ticker": "BHARTIARTL",
@@ -106,7 +86,7 @@
       "price": 1650.699951171875,
       "strategy": "bracket",
       "status": "paper_fill",
-      "pnl": null,
+      "pnl": -2248.69448242188,
       "portfolio_type": "india_paper"
     },
     {
@@ -581,18 +561,20 @@
       "status": "paper_fill",
       "pnl": -1751.197851562496,
       "portfolio_type": "india_paper"
+    },
+    {
+      "ts": "2026-09-01 09:06:07.653043",
+      "ticker": "HDFCBANK",
+      "side": "buy",
+      "qty": 132.0,
+      "price": 709.0,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": -924.0,
+      "portfolio_type": "india_paper"
     }
   ],
   "recent_signals": [
-    {
-      "ts": "2026-12-16 22:07:20.695566",
-      "ticker": "LLY",
-      "strategy": "mean_reversion",
-      "action": "buy",
-      "confidence": 0.65,
-      "acted": true,
-      "skip_reason": ""
-    },
     {
       "ts": "2026-12-11 20:23:51.280085",
       "ticker": "BHARTIARTL",
@@ -848,6 +830,15 @@
     {
       "ts": "2026-09-16 09:00:50.943410",
       "ticker": "AXISBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-16 09:00:50.301521",
+      "ticker": "SBIN",
       "strategy": "india_orb",
       "action": "buy",
       "confidence": 0.9,
@@ -1461,11 +1452,11 @@
     "summary": {
       "trades_today": 0,
       "pnl_today": 0.0,
-      "total_pnl": -88977.55000000009,
+      "total_pnl": -91226.24448242197,
       "total_trades": 156,
       "wins": 22,
-      "losses": 128,
-      "win_rate": 0.14666666666666667
+      "losses": 129,
+      "win_rate": 0.1456953642384106
     },
     "open_positions": [
       {
@@ -1477,11 +1468,6 @@
         "ticker": "EICHERMOT",
         "qty": 46,
         "avg_entry": 8070.0
-      },
-      {
-        "ticker": "ICICIBANK",
-        "qty": 113,
-        "avg_entry": 1650.7
       },
       {
         "ticker": "AUROPHARMA",
@@ -1502,10 +1488,10 @@
     "strategy_stats": [
       {
         "strategy": "bracket",
-        "trades": 2,
+        "trades": 3,
         "wins": 0,
-        "losses": 2,
-        "total_pnl": -8282.8,
+        "losses": 3,
+        "total_pnl": -10531.5,
         "win_rate": 0.0
       }
     ],
@@ -1573,8 +1559,8 @@
         "price": 1650.699951171875,
         "strategy": "bracket",
         "status": "paper_fill",
-        "pnl": null,
-        "notes": "SL=1630.80 TGT=1690.50"
+        "pnl": -2248.69448242188,
+        "notes": "SL=1630.80 TGT=1690.50 | STOP @1630.8"
       },
       {
         "ts": "2026-12-01 22:10:08.351820",
@@ -3234,8 +3220,8 @@
       "pnl": 0.0,
       "num_trades": 0,
       "wins": 22,
-      "losses": 128,
-      "win_rate": 0.14666666666666667
+      "losses": 129,
+      "win_rate": 0.1456953642384106
     },
     {
       "date": "2026-12-16",
