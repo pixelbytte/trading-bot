@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T22:07:21.253463",
-  "today": "2026-12-16",
+  "generated_at": "2026-12-17T01:41:02.229244",
+  "today": "2026-12-17",
   "summary": {
-    "trades_today": 1,
+    "trades_today": 0,
     "realized_pnl": 0.0,
     "dt_pnl": 0.0,
     "lt_pnl": 0.0,
@@ -12,6 +12,15 @@
   },
   "open_positions": [],
   "strategy_stats": [
+    {
+      "strategy": "mean_reversion",
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "total_pnl": -649.29,
+      "win_rate": 0.0,
+      "avg_r": -12.986
+    },
     {
       "strategy": "bracket",
       "trades": 2,
@@ -31,7 +40,7 @@
       "price": 1405.43,
       "strategy": "mean_reversion",
       "status": "OrderStatus.ACCEPTED",
-      "pnl": null,
+      "pnl": -649.2900000000002,
       "portfolio_type": "day_trading"
     },
     {
@@ -848,6 +857,16 @@
   ],
   "daily_history": [
     {
+      "date": "2026-12-17",
+      "pnl": 0.0,
+      "dt_pnl": 0.0,
+      "lt_pnl": 0.0,
+      "num_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0
+    },
+    {
       "date": "2026-12-16",
       "pnl": 0.0,
       "dt_pnl": 0.0,
@@ -1433,16 +1452,6 @@
       "dt_pnl": 0.0,
       "lt_pnl": 0.0,
       "num_trades": 0,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": 0.0
-    },
-    {
-      "date": "2026-10-06",
-      "pnl": 0.0,
-      "dt_pnl": 0.0,
-      "lt_pnl": 0.0,
-      "num_trades": 1,
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0
@@ -3221,6 +3230,14 @@
   },
   "india_daily_history": [
     {
+      "date": "2026-12-17",
+      "pnl": 0.0,
+      "num_trades": 0,
+      "wins": 22,
+      "losses": 128,
+      "win_rate": 0.14666666666666667
+    },
+    {
       "date": "2026-12-16",
       "pnl": 0.0,
       "num_trades": 0,
@@ -3686,14 +3703,6 @@
     },
     {
       "date": "2026-10-07",
-      "pnl": 0.0,
-      "num_trades": 0,
-      "wins": 21,
-      "losses": 117,
-      "win_rate": 0.15217391304347827
-    },
-    {
-      "date": "2026-10-06",
       "pnl": 0.0,
       "num_trades": 0,
       "wins": 21,
