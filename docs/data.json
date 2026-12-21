@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T00:03:16.765794",
-  "today": "2026-12-19",
+  "generated_at": "2026-12-21T11:28:04.260664",
+  "today": "2026-12-21",
   "summary": {
     "trades_today": 0,
     "realized_pnl": 0.0,
@@ -14,26 +14,15 @@
   "strategy_stats": [
     {
       "strategy": "bracket",
-      "trades": 3,
-      "wins": 0,
+      "trades": 4,
+      "wins": 1,
       "losses": 3,
-      "total_pnl": -10531.5,
-      "win_rate": 0.0,
-      "avg_r": -70.21
+      "total_pnl": 17850.34,
+      "win_rate": 25.0,
+      "avg_r": 89.252
     }
   ],
   "recent_trades": [
-    {
-      "ts": "2026-12-18 18:42:53.242444",
-      "ticker": "V",
-      "side": "buy",
-      "qty": 46.0,
-      "price": 429.11,
-      "strategy": "scalp",
-      "status": "OrderStatus.PENDING_NEW",
-      "pnl": null,
-      "portfolio_type": "day_trading"
-    },
     {
       "ts": "2026-12-11 20:23:51.292564",
       "ticker": "BHARTIARTL",
@@ -53,7 +42,7 @@
       "price": 5475.0,
       "strategy": "bracket",
       "status": "paper_fill",
-      "pnl": null,
+      "pnl": 28381.840000000007,
       "portfolio_type": "india_paper"
     },
     {
@@ -572,72 +561,20 @@
       "status": "paper_fill",
       "pnl": -1751.197851562496,
       "portfolio_type": "india_paper"
+    },
+    {
+      "ts": "2026-09-01 09:06:07.653043",
+      "ticker": "HDFCBANK",
+      "side": "buy",
+      "qty": 132.0,
+      "price": 709.0,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": -924.0,
+      "portfolio_type": "india_paper"
     }
   ],
   "recent_signals": [
-    {
-      "ts": "2026-12-18 22:29:07.402965",
-      "ticker": "AVGO",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-18 22:29:07.386015",
-      "ticker": "PLTR",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-18 18:42:54.940210",
-      "ticker": "AVGO",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-18 18:42:54.917585",
-      "ticker": "PLTR",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-18 18:42:54.894342",
-      "ticker": "META",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-18 18:42:54.864783",
-      "ticker": "AMZN",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-18 18:42:53.348318",
-      "ticker": "V",
-      "strategy": "scalp",
-      "action": "buy",
-      "confidence": 0.66,
-      "acted": true,
-      "skip_reason": ""
-    },
     {
       "ts": "2026-12-11 20:23:51.280085",
       "ticker": "BHARTIARTL",
@@ -844,9 +781,82 @@
       "confidence": 0.553,
       "acted": true,
       "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-18 08:41:10.722530",
+      "ticker": "BAJFINANCE",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.594,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-18 08:41:10.143272",
+      "ticker": "KOTAKBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.73,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-18 08:41:09.421257",
+      "ticker": "SBIN",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.641,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-18 08:41:08.354179",
+      "ticker": "HDFCBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-16 09:00:51.435068",
+      "ticker": "KOTAKBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.737,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-16 09:00:50.943410",
+      "ticker": "AXISBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-16 09:00:50.301521",
+      "ticker": "SBIN",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
     }
   ],
   "daily_history": [
+    {
+      "date": "2026-12-21",
+      "pnl": 0.0,
+      "dt_pnl": 0.0,
+      "lt_pnl": 0.0,
+      "num_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0
+    },
     {
       "date": "2026-12-19",
       "pnl": 0.0,
@@ -1436,27 +1446,17 @@
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0
-    },
-    {
-      "date": "2026-10-09",
-      "pnl": 0.0,
-      "dt_pnl": 0.0,
-      "lt_pnl": 0.0,
-      "num_trades": 0,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": 0.0
     }
   ],
   "india": {
     "summary": {
       "trades_today": 0,
       "pnl_today": 0.0,
-      "total_pnl": -91226.24448242197,
+      "total_pnl": -62844.40448242197,
       "total_trades": 156,
-      "wins": 22,
+      "wins": 23,
       "losses": 129,
-      "win_rate": 0.1456953642384106
+      "win_rate": 0.1513157894736842
     },
     "open_positions": [
       {
@@ -1475,11 +1475,6 @@
         "avg_entry": 1878.4
       },
       {
-        "ticker": "HAL",
-        "qty": 68,
-        "avg_entry": 5475.0
-      },
-      {
         "ticker": "BHARTIARTL",
         "qty": 185,
         "avg_entry": 2024.0
@@ -1488,11 +1483,11 @@
     "strategy_stats": [
       {
         "strategy": "bracket",
-        "trades": 3,
-        "wins": 0,
+        "trades": 4,
+        "wins": 1,
         "losses": 3,
-        "total_pnl": -10531.5,
-        "win_rate": 0.0
+        "total_pnl": 17850.34,
+        "win_rate": 25.0
       }
     ],
     "recent_trades": [
@@ -1515,8 +1510,8 @@
         "price": 5475.0,
         "strategy": "bracket",
         "status": "paper_fill",
-        "pnl": null,
-        "notes": "SL=5266.31 TGT=5892.38"
+        "pnl": 28381.840000000007,
+        "notes": "SL=5266.31 TGT=5892.38 | TARGET @5892.38"
       },
       {
         "ts": "2026-12-04 04:56:30.229582",
@@ -3216,6 +3211,14 @@
   },
   "india_daily_history": [
     {
+      "date": "2026-12-21",
+      "pnl": 0.0,
+      "num_trades": 0,
+      "wins": 23,
+      "losses": 129,
+      "win_rate": 0.1513157894736842
+    },
+    {
       "date": "2026-12-19",
       "pnl": 0.0,
       "num_trades": 0,
@@ -3681,14 +3684,6 @@
     },
     {
       "date": "2026-10-10",
-      "pnl": 0.0,
-      "num_trades": 0,
-      "wins": 21,
-      "losses": 117,
-      "win_rate": 0.15217391304347827
-    },
-    {
-      "date": "2026-10-09",
       "pnl": 0.0,
       "num_trades": 0,
       "wins": 21,
