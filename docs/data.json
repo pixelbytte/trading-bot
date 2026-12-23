@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T20:17:27.413001",
-  "today": "2026-12-22",
+  "generated_at": "2026-12-23T00:39:35.974356",
+  "today": "2026-12-23",
   "summary": {
     "trades_today": 0,
     "realized_pnl": 0.0,
@@ -576,6 +576,24 @@
   ],
   "recent_signals": [
     {
+      "ts": "2026-12-23 00:39:35.766628",
+      "ticker": "PLTR",
+      "strategy": "mean_reversion",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-23 00:39:35.736550",
+      "ticker": "META",
+      "strategy": "mean_reversion",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
       "ts": "2026-12-22 20:17:27.147719",
       "ticker": "PLTR",
       "strategy": "mean_reversion",
@@ -826,27 +844,19 @@
       "confidence": 0.641,
       "acted": true,
       "skip_reason": ""
-    },
-    {
-      "ts": "2026-09-18 08:41:08.354179",
-      "ticker": "HDFCBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.9,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-09-16 09:00:51.435068",
-      "ticker": "KOTAKBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.737,
-      "acted": true,
-      "skip_reason": ""
     }
   ],
   "daily_history": [
+    {
+      "date": "2026-12-23",
+      "pnl": 0.0,
+      "dt_pnl": 0.0,
+      "lt_pnl": 0.0,
+      "num_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0
+    },
     {
       "date": "2026-12-22",
       "pnl": 0.0,
@@ -1433,16 +1443,6 @@
       "dt_pnl": 0.0,
       "lt_pnl": 0.0,
       "num_trades": 1,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": 0.0
-    },
-    {
-      "date": "2026-10-12",
-      "pnl": 0.0,
-      "dt_pnl": 0.0,
-      "lt_pnl": 0.0,
-      "num_trades": 0,
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0
@@ -3211,6 +3211,14 @@
   },
   "india_daily_history": [
     {
+      "date": "2026-12-23",
+      "pnl": 0.0,
+      "num_trades": 0,
+      "wins": 23,
+      "losses": 129,
+      "win_rate": 0.1513157894736842
+    },
+    {
       "date": "2026-12-22",
       "pnl": 0.0,
       "num_trades": 0,
@@ -3676,14 +3684,6 @@
     },
     {
       "date": "2026-10-13",
-      "pnl": 0.0,
-      "num_trades": 0,
-      "wins": 21,
-      "losses": 117,
-      "win_rate": 0.15217391304347827
-    },
-    {
-      "date": "2026-10-12",
       "pnl": 0.0,
       "num_trades": 0,
       "wins": 21,
