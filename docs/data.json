@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T19:51:34.373716",
-  "today": "2026-12-23",
+  "generated_at": "2026-12-24T00:03:50.143817",
+  "today": "2026-12-24",
   "summary": {
     "trades_today": 0,
     "realized_pnl": 0.0,
@@ -576,6 +576,33 @@
   ],
   "recent_signals": [
     {
+      "ts": "2026-12-24 00:03:49.845722",
+      "ticker": "AVGO",
+      "strategy": "mean_reversion",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-24 00:03:49.828427",
+      "ticker": "PLTR",
+      "strategy": "mean_reversion",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-24 00:03:49.790922",
+      "ticker": "META",
+      "strategy": "mean_reversion",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
       "ts": "2026-12-23 19:51:34.047112",
       "ticker": "AVGO",
       "strategy": "mean_reversion",
@@ -817,36 +844,19 @@
       "confidence": 0.594,
       "acted": true,
       "skip_reason": ""
-    },
-    {
-      "ts": "2026-09-18 08:41:10.143272",
-      "ticker": "KOTAKBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.73,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-09-18 08:41:09.421257",
-      "ticker": "SBIN",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.641,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-09-18 08:41:08.354179",
-      "ticker": "HDFCBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.9,
-      "acted": true,
-      "skip_reason": ""
     }
   ],
   "daily_history": [
+    {
+      "date": "2026-12-24",
+      "pnl": 0.0,
+      "dt_pnl": 0.0,
+      "lt_pnl": 0.0,
+      "num_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0
+    },
     {
       "date": "2026-12-23",
       "pnl": 0.0,
@@ -1433,16 +1443,6 @@
       "dt_pnl": 0.0,
       "lt_pnl": 0.0,
       "num_trades": 0,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": 0.0
-    },
-    {
-      "date": "2026-10-13",
-      "pnl": 0.0,
-      "dt_pnl": 0.0,
-      "lt_pnl": 0.0,
-      "num_trades": 1,
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0
@@ -3211,6 +3211,14 @@
   },
   "india_daily_history": [
     {
+      "date": "2026-12-24",
+      "pnl": 0.0,
+      "num_trades": 0,
+      "wins": 23,
+      "losses": 129,
+      "win_rate": 0.1513157894736842
+    },
+    {
       "date": "2026-12-23",
       "pnl": 0.0,
       "num_trades": 0,
@@ -3676,14 +3684,6 @@
     },
     {
       "date": "2026-10-14",
-      "pnl": 0.0,
-      "num_trades": 0,
-      "wins": 21,
-      "losses": 117,
-      "win_rate": 0.15217391304347827
-    },
-    {
-      "date": "2026-10-13",
       "pnl": 0.0,
       "num_trades": 0,
       "wins": 21,
