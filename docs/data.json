@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T19:40:04.380275",
+  "generated_at": "2026-12-25T23:34:31.690520",
   "today": "2026-12-25",
   "summary": {
-    "trades_today": 4,
-    "realized_pnl": -1729.2869499999986,
-    "dt_pnl": -1729.2869499999986,
+    "trades_today": 5,
+    "realized_pnl": -2427.386949999998,
+    "dt_pnl": -2427.386949999998,
     "lt_pnl": 0.0,
     "wins": 0,
-    "losses": 2,
+    "losses": 3,
     "win_rate": 0.0
   },
   "open_positions": [],
@@ -22,6 +22,15 @@
       "avg_r": 21.081
     },
     {
+      "strategy": "ma_rsi",
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "total_pnl": -698.1,
+      "win_rate": 0.0,
+      "avg_r": -13.962
+    },
+    {
       "strategy": "stage2_trend",
       "trades": 2,
       "wins": 0,
@@ -33,7 +42,7 @@
   ],
   "recent_trades": [
     {
-      "ts": "2026-12-25 19:40:03.220497",
+      "ts": "2026-12-25 23:34:30.424373",
       "ticker": "MA",
       "side": "buy",
       "qty": 13.0,
@@ -41,6 +50,17 @@
       "strategy": "ma_rsi",
       "status": "OrderStatus.ACCEPTED",
       "pnl": null,
+      "portfolio_type": "day_trading"
+    },
+    {
+      "ts": "2026-12-25 19:40:03.220497",
+      "ticker": "MA",
+      "side": "buy",
+      "qty": 13.0,
+      "price": 710.04,
+      "strategy": "ma_rsi",
+      "status": "OrderStatus.ACCEPTED",
+      "pnl": -698.0999999999991,
       "portfolio_type": "day_trading"
     },
     {
@@ -570,20 +590,90 @@
       "status": "paper_fill",
       "pnl": -756.802148437504,
       "portfolio_type": "india_paper"
-    },
-    {
-      "ts": "2026-09-04 08:24:51.036803",
-      "ticker": "KOTAKBANK",
-      "side": "buy",
-      "qty": 220.0,
-      "price": 424.75,
-      "strategy": "bracket",
-      "status": "paper_fill",
-      "pnl": -593.9999999999975,
-      "portfolio_type": "india_paper"
     }
   ],
   "recent_signals": [
+    {
+      "ts": "2026-12-25 23:34:31.381179",
+      "ticker": "AVGO",
+      "strategy": "mean_reversion",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-25 23:34:31.358020",
+      "ticker": "XOM",
+      "strategy": "momentum",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-25 23:34:31.334707",
+      "ticker": "HD",
+      "strategy": "momentum",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-25 23:34:31.310663",
+      "ticker": "LLY",
+      "strategy": "momentum",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-25 23:34:31.285762",
+      "ticker": "MA",
+      "strategy": "mean_reversion",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-25 23:34:31.260506",
+      "ticker": "V",
+      "strategy": "mean_reversion",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-25 23:34:31.235879",
+      "ticker": "PLTR",
+      "strategy": "mean_reversion",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-25 23:34:31.208899",
+      "ticker": "META",
+      "strategy": "mean_reversion",
+      "action": "sell",
+      "confidence": 0.65,
+      "acted": false,
+      "skip_reason": "no position to sell"
+    },
+    {
+      "ts": "2026-12-25 23:34:30.454385",
+      "ticker": "MA",
+      "strategy": "ma_rsi",
+      "action": "buy",
+      "confidence": 0.7,
+      "acted": true,
+      "skip_reason": ""
+    },
     {
       "ts": "2026-12-25 19:40:04.119713",
       "ticker": "AVGO",
@@ -772,98 +862,17 @@
       "confidence": 0.7,
       "acted": true,
       "skip_reason": ""
-    },
-    {
-      "ts": "2026-10-26 09:35:55.844888",
-      "ticker": "AXISBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.624,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-10-22 09:06:29.772517",
-      "ticker": "KOTAKBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.556,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-10-22 09:06:28.635160",
-      "ticker": "SBIN",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.9,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-10-16 08:41:54.314332",
-      "ticker": "BAJFINANCE",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.897,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-10-15 08:46:20.958892",
-      "ticker": "BAJFINANCE",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.852,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-10-15 08:46:20.531805",
-      "ticker": "KOTAKBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.878,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-10-15 08:46:19.678926",
-      "ticker": "AXISBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.745,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-10-15 08:46:19.285690",
-      "ticker": "SBIN",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.762,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-10-15 08:46:18.886806",
-      "ticker": "ICICIBANK",
-      "strategy": "india_orb",
-      "action": "buy",
-      "confidence": 0.9,
-      "acted": true,
-      "skip_reason": ""
     }
   ],
   "daily_history": [
     {
       "date": "2026-12-25",
-      "pnl": -1729.2869499999986,
-      "dt_pnl": -1729.2869499999986,
+      "pnl": -2427.386949999998,
+      "dt_pnl": -2427.386949999998,
       "lt_pnl": 0.0,
-      "num_trades": 4,
+      "num_trades": 5,
       "wins": 0,
-      "losses": 2,
+      "losses": 3,
       "win_rate": 0.0
     },
     {
