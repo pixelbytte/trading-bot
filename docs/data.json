@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T23:59:45.382800",
-  "today": "2026-12-24",
+  "generated_at": "2026-12-25T01:01:20.683208",
+  "today": "2026-12-25",
   "summary": {
-    "trades_today": 5,
-    "realized_pnl": -2427.386949999998,
-    "dt_pnl": -2427.386949999998,
+    "trades_today": 0,
+    "realized_pnl": 0.0,
+    "dt_pnl": 0.0,
     "lt_pnl": 0.0,
     "wins": 0,
-    "losses": 3,
+    "losses": 0,
     "win_rate": 0.0
   },
   "open_positions": [],
@@ -23,10 +23,10 @@
     },
     {
       "strategy": "ma_rsi",
-      "trades": 1,
+      "trades": 2,
       "wins": 0,
-      "losses": 1,
-      "total_pnl": -698.1,
+      "losses": 2,
+      "total_pnl": -1396.2,
       "win_rate": 0.0,
       "avg_r": -13.962
     },
@@ -49,7 +49,7 @@
       "price": 710.04,
       "strategy": "ma_rsi",
       "status": "OrderStatus.ACCEPTED",
-      "pnl": null,
+      "pnl": -698.0999999999991,
       "portfolio_type": "day_trading"
     },
     {
@@ -866,6 +866,16 @@
   ],
   "daily_history": [
     {
+      "date": "2026-12-25",
+      "pnl": 0.0,
+      "dt_pnl": 0.0,
+      "lt_pnl": 0.0,
+      "num_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0
+    },
+    {
       "date": "2026-12-24",
       "pnl": -2427.386949999998,
       "dt_pnl": -2427.386949999998,
@@ -1453,16 +1463,6 @@
       "num_trades": 6,
       "wins": 0,
       "losses": 4,
-      "win_rate": 0.0
-    },
-    {
-      "date": "2026-10-14",
-      "pnl": 0.0,
-      "dt_pnl": 0.0,
-      "lt_pnl": 0.0,
-      "num_trades": 0,
-      "wins": 0,
-      "losses": 0,
       "win_rate": 0.0
     }
   ],
@@ -3224,6 +3224,14 @@
   },
   "india_daily_history": [
     {
+      "date": "2026-12-25",
+      "pnl": 0.0,
+      "num_trades": 0,
+      "wins": 23,
+      "losses": 130,
+      "win_rate": 0.1503267973856209
+    },
+    {
       "date": "2026-12-24",
       "pnl": 0.0,
       "num_trades": 0,
@@ -3694,14 +3702,6 @@
       "wins": 21,
       "losses": 121,
       "win_rate": 0.14788732394366197
-    },
-    {
-      "date": "2026-10-14",
-      "pnl": 0.0,
-      "num_trades": 0,
-      "wins": 21,
-      "losses": 117,
-      "win_rate": 0.15217391304347827
     }
   ]
 }
