@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:01:20.683208",
+  "generated_at": "2026-12-25T11:17:24.404189",
   "today": "2026-12-25",
   "summary": {
     "trades_today": 0,
@@ -20,82 +20,9 @@
       "total_pnl": 5270.34,
       "win_rate": 20.0,
       "avg_r": 21.081
-    },
-    {
-      "strategy": "ma_rsi",
-      "trades": 2,
-      "wins": 0,
-      "losses": 2,
-      "total_pnl": -1396.2,
-      "win_rate": 0.0,
-      "avg_r": -13.962
-    },
-    {
-      "strategy": "stage2_trend",
-      "trades": 2,
-      "wins": 0,
-      "losses": 2,
-      "total_pnl": -1729.29,
-      "win_rate": 0.0,
-      "avg_r": -17.293
     }
   ],
   "recent_trades": [
-    {
-      "ts": "2026-12-24 23:59:44.532150",
-      "ticker": "MA",
-      "side": "buy",
-      "qty": 13.0,
-      "price": 710.04,
-      "strategy": "ma_rsi",
-      "status": "OrderStatus.ACCEPTED",
-      "pnl": -698.0999999999991,
-      "portfolio_type": "day_trading"
-    },
-    {
-      "ts": "2026-12-24 19:52:36.804456",
-      "ticker": "MA",
-      "side": "buy",
-      "qty": 13.0,
-      "price": 710.04,
-      "strategy": "ma_rsi",
-      "status": "OrderStatus.ACCEPTED",
-      "pnl": -698.0999999999991,
-      "portfolio_type": "day_trading"
-    },
-    {
-      "ts": "2026-12-24 19:39:28.803004",
-      "ticker": "PLTR",
-      "side": "buy",
-      "qty": 54.0,
-      "price": 218.72,
-      "strategy": "stage2_trend",
-      "status": "OrderStatus.ACCEPTED",
-      "pnl": null,
-      "portfolio_type": "day_trading"
-    },
-    {
-      "ts": "2026-12-24 19:39:28.154750",
-      "ticker": "MA",
-      "side": "buy",
-      "qty": 16.0,
-      "price": 710.04,
-      "strategy": "stage2_trend",
-      "status": "OrderStatus.ACCEPTED",
-      "pnl": -859.1999999999989,
-      "portfolio_type": "day_trading"
-    },
-    {
-      "ts": "2026-12-24 19:39:27.553472",
-      "ticker": "V",
-      "side": "buy",
-      "qty": 25.0,
-      "price": 465.05,
-      "strategy": "stage2_trend",
-      "status": "OrderStatus.ACCEPTED",
-      "pnl": -870.0869499999997,
-      "portfolio_type": "day_trading"
-    },
     {
       "ts": "2026-12-11 20:23:51.292564",
       "ticker": "BHARTIARTL",
@@ -590,207 +517,64 @@
       "status": "paper_fill",
       "pnl": -756.802148437504,
       "portfolio_type": "india_paper"
+    },
+    {
+      "ts": "2026-09-04 08:24:51.036803",
+      "ticker": "KOTAKBANK",
+      "side": "buy",
+      "qty": 220.0,
+      "price": 424.75,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": -593.9999999999975,
+      "portfolio_type": "india_paper"
+    },
+    {
+      "ts": "2026-09-04 08:24:50.522321",
+      "ticker": "AXISBANK",
+      "side": "buy",
+      "qty": 73.0,
+      "price": 1278.5,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": -1182.6000000000033,
+      "portfolio_type": "india_paper"
+    },
+    {
+      "ts": "2026-09-04 08:24:49.323289",
+      "ticker": "HDFCBANK",
+      "side": "buy",
+      "qty": 131.0,
+      "price": 714.7000122070312,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": -792.5515991210967,
+      "portfolio_type": "india_paper"
+    },
+    {
+      "ts": "2026-09-02 08:19:40.308759",
+      "ticker": "BAJFINANCE",
+      "side": "buy",
+      "qty": 88.0,
+      "price": 1055.5999755859375,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": -1751.197851562496,
+      "portfolio_type": "india_paper"
+    },
+    {
+      "ts": "2026-09-01 09:06:07.653043",
+      "ticker": "HDFCBANK",
+      "side": "buy",
+      "qty": 132.0,
+      "price": 709.0,
+      "strategy": "bracket",
+      "status": "paper_fill",
+      "pnl": -924.0,
+      "portfolio_type": "india_paper"
     }
   ],
   "recent_signals": [
-    {
-      "ts": "2026-12-24 23:59:45.072890",
-      "ticker": "AVGO",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 23:59:45.052278",
-      "ticker": "XOM",
-      "strategy": "momentum",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 23:59:45.031153",
-      "ticker": "HD",
-      "strategy": "momentum",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 23:59:45.008443",
-      "ticker": "LLY",
-      "strategy": "momentum",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 23:59:44.987980",
-      "ticker": "MA",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 23:59:44.967088",
-      "ticker": "V",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 23:59:44.945070",
-      "ticker": "PLTR",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 23:59:44.923417",
-      "ticker": "META",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 23:59:44.557347",
-      "ticker": "MA",
-      "strategy": "ma_rsi",
-      "action": "buy",
-      "confidence": 0.7,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-12-24 19:52:37.326926",
-      "ticker": "AVGO",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 19:52:37.310582",
-      "ticker": "XOM",
-      "strategy": "momentum",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 19:52:37.295489",
-      "ticker": "HD",
-      "strategy": "momentum",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 19:52:37.280197",
-      "ticker": "LLY",
-      "strategy": "momentum",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 19:52:37.264907",
-      "ticker": "MA",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 19:52:37.249300",
-      "ticker": "V",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 19:52:37.233238",
-      "ticker": "PLTR",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 19:52:37.215201",
-      "ticker": "META",
-      "strategy": "mean_reversion",
-      "action": "sell",
-      "confidence": 0.65,
-      "acted": false,
-      "skip_reason": "no position to sell"
-    },
-    {
-      "ts": "2026-12-24 19:52:36.824446",
-      "ticker": "MA",
-      "strategy": "ma_rsi",
-      "action": "buy",
-      "confidence": 0.7,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-12-24 19:39:28.836041",
-      "ticker": "PLTR",
-      "strategy": "stage2_trend",
-      "action": "buy",
-      "confidence": 0.8,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-12-24 19:39:28.450193",
-      "ticker": "AMZN",
-      "strategy": "stage2_trend",
-      "action": "buy",
-      "confidence": 0.8,
-      "acted": false,
-      "skip_reason": "position size 0"
-    },
-    {
-      "ts": "2026-12-24 19:39:28.187237",
-      "ticker": "MA",
-      "strategy": "stage2_trend",
-      "action": "buy",
-      "confidence": 0.8,
-      "acted": true,
-      "skip_reason": ""
-    },
-    {
-      "ts": "2026-12-24 19:39:27.588875",
-      "ticker": "V",
-      "strategy": "stage2_trend",
-      "action": "buy",
-      "confidence": 0.8,
-      "acted": true,
-      "skip_reason": ""
-    },
     {
       "ts": "2026-12-11 20:23:51.280085",
       "ticker": "BHARTIARTL",
@@ -860,6 +644,204 @@
       "strategy": "ma_rsi",
       "action": "buy",
       "confidence": 0.7,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-10-26 09:35:55.844888",
+      "ticker": "AXISBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.624,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-10-22 09:06:29.772517",
+      "ticker": "KOTAKBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.556,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-10-22 09:06:28.635160",
+      "ticker": "SBIN",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-10-16 08:41:54.314332",
+      "ticker": "BAJFINANCE",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.897,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-10-15 08:46:20.958892",
+      "ticker": "BAJFINANCE",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.852,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-10-15 08:46:20.531805",
+      "ticker": "KOTAKBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.878,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-10-15 08:46:19.678926",
+      "ticker": "AXISBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.745,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-10-15 08:46:19.285690",
+      "ticker": "SBIN",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.762,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-10-15 08:46:18.886806",
+      "ticker": "ICICIBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-10-15 08:46:17.937793",
+      "ticker": "HDFCBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-25 09:18:09.132295",
+      "ticker": "BAJFINANCE",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.696,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-25 09:18:08.281559",
+      "ticker": "AXISBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-23 09:00:53.922571",
+      "ticker": "BAJFINANCE",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.753,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-23 09:00:52.142964",
+      "ticker": "SBIN",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.691,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-18 08:41:11.177617",
+      "ticker": "HAL",
+      "strategy": "nse_oversold_bounce",
+      "action": "buy",
+      "confidence": 0.553,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-18 08:41:10.722530",
+      "ticker": "BAJFINANCE",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.594,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-18 08:41:10.143272",
+      "ticker": "KOTAKBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.73,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-18 08:41:09.421257",
+      "ticker": "SBIN",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.641,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-18 08:41:08.354179",
+      "ticker": "HDFCBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-16 09:00:51.435068",
+      "ticker": "KOTAKBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.737,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-16 09:00:50.943410",
+      "ticker": "AXISBANK",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
+      "acted": true,
+      "skip_reason": ""
+    },
+    {
+      "ts": "2026-09-16 09:00:50.301521",
+      "ticker": "SBIN",
+      "strategy": "india_orb",
+      "action": "buy",
+      "confidence": 0.9,
       "acted": true,
       "skip_reason": ""
     }
