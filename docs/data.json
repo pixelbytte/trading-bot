@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T20:49:43.341862",
-  "today": "2026-12-31",
+  "generated_at": "2027-01-01T01:46:33.755906",
+  "today": "2027-01-01",
   "summary": {
     "trades_today": 0,
     "realized_pnl": 0.0,
@@ -848,6 +848,16 @@
   ],
   "daily_history": [
     {
+      "date": "2027-01-01",
+      "pnl": 0.0,
+      "dt_pnl": 0.0,
+      "lt_pnl": 0.0,
+      "num_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0
+    },
+    {
       "date": "2026-12-31",
       "pnl": 0.0,
       "dt_pnl": 0.0,
@@ -1435,16 +1445,6 @@
       "num_trades": 0,
       "wins": 0,
       "losses": 0,
-      "win_rate": 0.0
-    },
-    {
-      "date": "2026-10-22",
-      "pnl": -2352.2000000000044,
-      "dt_pnl": 0.0,
-      "lt_pnl": 0.0,
-      "num_trades": 2,
-      "wins": 0,
-      "losses": 2,
       "win_rate": 0.0
     }
   ],
@@ -3206,6 +3206,14 @@
   },
   "india_daily_history": [
     {
+      "date": "2027-01-01",
+      "pnl": 0.0,
+      "num_trades": 0,
+      "wins": 23,
+      "losses": 130,
+      "win_rate": 0.1503267973856209
+    },
+    {
       "date": "2026-12-31",
       "pnl": 0.0,
       "num_trades": 0,
@@ -3673,14 +3681,6 @@
       "date": "2026-10-23",
       "pnl": 0.0,
       "num_trades": 0,
-      "wins": 21,
-      "losses": 125,
-      "win_rate": 0.14383561643835616
-    },
-    {
-      "date": "2026-10-22",
-      "pnl": -2352.2000000000044,
-      "num_trades": 2,
       "wins": 21,
       "losses": 125,
       "win_rate": 0.14383561643835616
